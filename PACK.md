@@ -1,0 +1,68 @@
+# Community pack
+
+These are skills I use and did not write. Each one is installed straight from its author's own repository, so nothing is copied here and the author keeps the credit, the stars and the license.
+
+```
+/plugin marketplace add mhsaad13/claude-skills
+/plugin install <install name>@mhsaad13
+```
+
+### Websites and interfaces
+
+| Install name | What it does | Author and source | License | Good to know |
+|---|---|---|---|---|
+| `awwwards` | Builds a complete, art-directed website from one line. | [juliobsz/skills](https://github.com/juliobsz/skills) | MIT |  |
+| `jury` | Scores a live site from screenshots and measurements, with a ranked fix list. | [juliobsz/skills](https://github.com/juliobsz/skills) | MIT |  |
+| `impeccable` | Designs, critiques and polishes app and web interfaces. | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Apache-2.0 | Installs hooks and agents that run in your sessions. |
+| `ui-ux-pro-max` | Searchable styles, palettes, font pairings and UX rules. | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT |  |
+| `unslop` | Gives a generic screen its own character. | [heydamir/unslop](https://github.com/heydamir/unslop) | CC-BY-4.0 |  |
+| `make-interfaces-feel-better` | Small details that make an interface feel right. | [jakubkrehel/make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better) | MIT |  |
+| `replica-skill` | Maps an existing app, then rebuilds the idea as your own. | [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) | MIT |  |
+
+### Motion and video
+
+| Install name | What it does | Author and source | License | Good to know |
+|---|---|---|---|---|
+| `emil` | Animation and design engineering, including apple-design and review-animations. | [emilkowalski/skill](https://github.com/emilkowalski/skill) | MIT |  |
+| `gsap-skills` | Official GSAP skills: tweens, timelines, ScrollTrigger, React. | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | MIT |  |
+| `transitions-dev` | Ready-made CSS transitions. | [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) | Custom | Free to use in your projects. The library itself may not be redistributed, so this pack only links to it. |
+| `motion-graphics-skills` | Animated charts, title sequences and launch films. | [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) | MIT |  |
+| `hyperframes` | Makes videos from HTML. | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 |  |
+
+### Writing and marketing
+
+| Install name | What it does | Author and source | License | Good to know |
+|---|---|---|---|---|
+| `taste-skill` | Design and copy taste, including taste-copywriting. | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | MIT |  |
+| `humanizer` | Removes the signs of AI writing. | [blader/humanizer](https://github.com/blader/humanizer) | MIT |  |
+| `marketing-skills` | Copywriting, conversion, SEO, pricing and launch. | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | 53 skills. |
+
+### Code
+
+| Install name | What it does | Author and source | License | Good to know |
+|---|---|---|---|---|
+| `andrej-karpathy-skills` | Guidelines against common LLM coding mistakes. | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | MIT | License is stated in the plugin manifest; there is no LICENSE file. |
+| `ponytail` | Pushes for the least code that works. | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | MIT | Installs hooks that run in your sessions. Asks for a few settings on install. |
+| `graphify` | Turns a codebase or documents into a knowledge graph. | [safishamsi/graphify](https://github.com/safishamsi/graphify) | Apache-2.0 | Installs hooks that run in your sessions, and an MCP server. |
+| `ecc` | Large library of engineering playbooks and agents. | [affaan-m/everything-claude-code](https://github.com/affaan-m/everything-claude-code) | MIT | Very large: over 400 skills and 72 agents, plus hooks and an MCP server. Install it alone and see if you like it. |
+| `find-skills` | Finds and installs other skills. | [vercel-labs/skills](https://github.com/vercel-labs/skills) | MIT |  |
+
+### Research and decisions
+
+| Install name | What it does | Author and source | License | Good to know |
+|---|---|---|---|---|
+| `agent-reach` | Reads public posts, transcripts and threads. | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | MIT | Installs command-line tools. Some sites need your own login. |
+| `llm-council` | Five advisers argue over a decision, then a verdict. | [aiwithremy/claude-skills-llm-council](https://github.com/aiwithremy/claude-skills-llm-council) | Not stated | No license is stated, so this pack only links to it. Uses many tokens. |
+| `day-trader-skill` | Practice analysis for US stocks with a paper broker. | [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) | MIT | Not financial advice. |
+
+## How it works
+
+- **Pinned.** Every entry points to one exact commit, the one I installed and checked. An author's later change can't reach you until the pin here is moved.
+- **Checked every month.** A [scheduled job](.github/workflows/pack-check.yml) looks for repositories that have gone, licenses that changed and pins that have fallen behind.
+- **What was checked.** Every entry was installed with Claude Code on 27 December 2026, and its skills showed up. I have not run formal tests on these skills, and I have not audited their code for security.
+
+A skill is a set of instructions that Claude follows, and hooks run commands on your computer. Read a skill before you install it, wherever you found it.
+
+## If you wrote one of these
+
+Open an issue if you want your entry changed or removed, and I'll do it.

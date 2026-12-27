@@ -1,0 +1,15 @@
+name: Suggest a skill for the pack
+description: A skill by someone else that belongs here
+labels: [pack]
+body:
+  - type: input
+    id: link
+    attributes: {label: Link to its repository}
+    validations: {required: true}
+  - type: input
+    id: license
+    attributes: {label: License}
+  - type: textarea
+    id: why
+    attributes: {label: "What do you use it for?"}
+    validations: {required: true}

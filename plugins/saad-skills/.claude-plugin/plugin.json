@@ -1,0 +1,10 @@
+{
+  "name": "saad-skills",
+  "version": "1.0.0",
+  "description": "Four tested skills: run a big goal, tune a prompt, design slides that don't look AI-made, and write a look-back post.",
+  "author": { "name": "Saad Mahdaoui", "url": "https://github.com/mhsaad13" },
+  "homepage": "https://github.com/mhsaad13/claude-skills",
+  "repository": "https://github.com/mhsaad13/claude-skills",
+  "license": "MIT",
+  "keywords": ["skills", "productivity", "presentations", "prompting", "writing"]
+}

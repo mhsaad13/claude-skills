@@ -1,0 +1,21 @@
+name: A skill gave a bad result
+description: Show the prompt and what came back
+labels: [bug]
+body:
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Skill
+      options: [goal-runner, prompt-tuner, human-slide-design, storytime, something in the pack]
+    validations: {required: true}
+  - type: textarea
+    id: prompt
+    attributes: {label: What you typed, description: Remove private details first.}
+    validations: {required: true}
+  - type: textarea
+    id: result
+    attributes: {label: What you got, and what you expected}
+    validations: {required: true}
+  - type: input
+    id: where
+    attributes: {label: Where you ran it, placeholder: "Claude Code, claude.ai, Cursor... and which model"}

@@ -1,0 +1,12 @@
+# Notes, Harbour Lab fellowship (Feb to July 2026), Porto
+- Feb 9: accepted. Partner of the programme: City of Porto innovation office. I thought it was a coding course.
+- Topic: small restaurants throw away food because they guess tomorrow's demand.
+- Interviews log: 43 rows in the sheet (last updated in May).
+- Talked to: family restaurants, two school canteens, a hotel kitchen, a bakery, food bank volunteers. Asked how they decide quantities, what they throw away, who decides.
+- Ricardo at Tasca do Cais, 900 000 000, throws away 20 kg a week, please keep private.
+- Mentoring every Tuesday: Inês Prata (ex-CFO at a retailer), Tom Weller.
+- March: customer discovery workshop. April: lean canvas. June: paper prototype tested in 3 kitchens.
+- Applied to the EU seed grant, rejected in June.
+- July 3: demo day at the harbour.
+- Programme team: Marta and Duarte. Community dinners at Casa Azul.
+- Open question: will kitchens trust a number that comes from a phone?

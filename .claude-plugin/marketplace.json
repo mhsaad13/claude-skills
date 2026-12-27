@@ -1,0 +1,473 @@
+{
+  "name": "mhsaad13",
+  "owner": {
+    "name": "Saad Mahdaoui",
+    "url": "https://github.com/mhsaad13"
+  },
+  "description": "Four tested Claude skills by Saad Mahdaoui, and a credited pack of community skills installed from their authors' own repositories.",
+  "plugins": [
+    {
+      "name": "saad-skills",
+      "source": "./plugins/saad-skills",
+      "description": "Four tested skills by Saad Mahdaoui: goal-runner, prompt-tuner, human-slide-design, storytime.",
+      "author": {
+        "name": "Saad Mahdaoui",
+        "url": "https://github.com/mhsaad13"
+      },
+      "license": "MIT",
+      "category": "productivity"
+    },
+    {
+      "name": "awwwards",
+      "source": {
+        "source": "git-subdir",
+        "url": "juliobsz/skills",
+        "path": "awwwards",
+        "sha": "f8ffba28b94a5ca20c5c75821af1c5fce5557a27"
+      },
+      "description": "Builds a complete, art-directed website from one line. By juliobsz.",
+      "author": {
+        "name": "juliobsz",
+        "url": "https://github.com/juliobsz"
+      },
+      "homepage": "https://github.com/juliobsz/skills",
+      "category": "websites",
+      "tags": [
+        "community"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "jury",
+      "source": {
+        "source": "git-subdir",
+        "url": "juliobsz/skills",
+        "path": "jury",
+        "sha": "f8ffba28b94a5ca20c5c75821af1c5fce5557a27"
+      },
+      "description": "Scores a live site from screenshots and measurements, with a ranked fix list. By juliobsz.",
+      "author": {
+        "name": "juliobsz",
+        "url": "https://github.com/juliobsz"
+      },
+      "homepage": "https://github.com/juliobsz/skills",
+      "category": "websites",
+      "tags": [
+        "community"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "impeccable",
+      "source": {
+        "source": "git-subdir",
+        "url": "pbakaus/impeccable",
+        "path": "plugin",
+        "sha": "6e7765487e0753ba4ac7fd9cd8af6b6086e7d78a"
+      },
+      "description": "Designs, critiques and polishes app and web interfaces. By pbakaus.",
+      "author": {
+        "name": "pbakaus",
+        "url": "https://github.com/pbakaus"
+      },
+      "homepage": "https://github.com/pbakaus/impeccable",
+      "category": "websites",
+      "tags": [
+        "community"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "source": {
+        "source": "github",
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "sha": "6ee57c6a2942d0ab868b022229f5a20c306e9f9a"
+      },
+      "description": "Searchable styles, palettes, font pairings and UX rules. By nextlevelbuilder.",
+      "author": {
+        "name": "nextlevelbuilder",
+        "url": "https://github.com/nextlevelbuilder"
+      },
+      "homepage": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "category": "websites",
+      "tags": [
+        "community"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "unslop",
+      "source": {
+        "source": "github",
+        "repo": "heydamir/unslop",
+        "sha": "86c7e48a902b3ebab404a79489efdf16ae068773"
+      },
+      "description": "Gives a generic screen its own character. By heydamir.",
+      "author": {
+        "name": "heydamir",
+        "url": "https://github.com/heydamir"
+      },
+      "homepage": "https://github.com/heydamir/unslop",
+      "category": "websites",
+      "tags": [
+        "community"
+      ],
+      "license": "CC-BY-4.0"
+    },
+    {
+      "name": "make-interfaces-feel-better",
+      "source": {
+        "source": "github",
+        "repo": "jakubkrehel/make-interfaces-feel-better",
+        "sha": "9aa32c09fcc396e1bbcab01ab43eb25a7434f12d"
+      },
+      "description": "Small details that make an interface feel right. By jakubkrehel.",
+      "author": {
+        "name": "jakubkrehel",
+        "url": "https://github.com/jakubkrehel"
+      },
+      "homepage": "https://github.com/jakubkrehel/make-interfaces-feel-better",
+      "category": "websites",
+      "tags": [
+        "community"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "replica-skill",
+      "source": {
+        "source": "github",
+        "repo": "Jakeschincariol/replica-skill",
+        "sha": "77c9436fb3d18c3d58169efb8caf4fe906b0dc51"
+      },
+      "description": "Maps an existing app, then rebuilds the idea as your own. By Jakeschincariol.",
+      "author": {
+        "name": "Jakeschincariol",
+        "url": "https://github.com/Jakeschincariol"
+      },
+      "homepage": "https://github.com/Jakeschincariol/replica-skill",
+      "category": "websites",
+      "tags": [
+        "community"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "emil",
+      "source": {
+        "source": "github",
+        "repo": "emilkowalski/skill",
+        "sha": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
+      },
+      "description": "Animation and design engineering, including apple-design and review-animations. By emilkowalski.",
+      "author": {
+        "name": "emilkowalski",
+        "url": "https://github.com/emilkowalski"
+      },
+      "homepage": "https://github.com/emilkowalski/skill",
+      "category": "motion",
+      "tags": [
+        "community"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "gsap-skills",
+      "source": {
+        "source": "github",
+        "repo": "greensock/gsap-skills",
+        "sha": "aed9cfd3277740755f6bfc1155c7aa645403b760"
+      },
+      "description": "Official GSAP skills: tweens, timelines, ScrollTrigger, React. By greensock.",
+      "author": {
+        "name": "greensock",
+        "url": "https://github.com/greensock"
+      },
+      "homepage": "https://github.com/greensock/gsap-skills",
+      "category": "motion",
+      "tags": [
+        "community"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "transitions-dev",
+      "source": {
+        "source": "git-subdir",
+        "url": "Jakubantalik/transitions.dev",
+        "path": "skills",
+        "sha": "fbd2aee22cc504cd8e33a604e1d05efa34719b1b"
+      },
+      "description": "Ready-made CSS transitions. By Jakubantalik.",
+      "author": {
+        "name": "Jakubantalik",
+        "url": "https://github.com/Jakubantalik"
+      },
+      "homepage": "https://github.com/Jakubantalik/transitions.dev",
+      "category": "motion",
+      "tags": [
+        "community"
+      ],
+      "skills": [
+        "./transitions-dev",
+        "./transitions-polish",
+        "./transitions-ds",
+        "./transitions-ui-generation"
+      ]
+    },
+    {
+      "name": "motion-graphics-skills",
+      "source": {
+        "source": "github",
+        "repo": "charlie947/motion-graphics-skills",
+        "sha": "229022ebca76972e119e36ada23a1648d51665ab"
+      },
+      "description": "Animated charts, title sequences and launch films. By charlie947.",
+      "author": {
+        "name": "charlie947",
+        "url": "https://github.com/charlie947"
+      },
+      "homepage": "https://github.com/charlie947/motion-graphics-skills",
+      "category": "motion",
+      "tags": [
+        "community"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "hyperframes",
+      "source": {
+        "source": "github",
+        "repo": "heygen-com/hyperframes",
+        "sha": "497ea1c2291f2c483f2bfc1e68d97c7d5ffba758"
+      },
+      "description": "Makes videos from HTML. By heygen-com.",
+      "author": {
+        "name": "heygen-com",
+        "url": "https://github.com/heygen-com"
+      },
+      "homepage": "https://github.com/heygen-com/hyperframes",
+      "category": "motion",
+      "tags": [
+        "community"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "taste-skill",
+      "source": {
+        "source": "github",
+        "repo": "Leonxlnx/taste-skill",
+        "sha": "033b4aa63209158a6a8dd90c8a20bc2e782efbca"
+      },
+      "description": "Design and copy taste, including taste-copywriting. By Leonxlnx.",
+      "author": {
+        "name": "Leonxlnx",
+        "url": "https://github.com/Leonxlnx"
+      },
+      "homepage": "https://github.com/Leonxlnx/taste-skill",
+      "category": "writing",
+      "tags": [
+        "community"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "humanizer",
+      "source": {
+        "source": "github",
+        "repo": "blader/humanizer",
+        "sha": "772ddef05eaca885ea74a24eb3ff56c96a200a3b"
+      },
+      "description": "Removes the signs of AI writing. By blader.",
+      "author": {
+        "name": "blader",
+        "url": "https://github.com/blader"
+      },
+      "homepage": "https://github.com/blader/humanizer",
+      "category": "writing",
+      "tags": [
+        "community"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "marketing-skills",
+      "source": {
+        "source": "github",
+        "repo": "coreyhaines31/marketingskills",
+        "sha": "52e78c716af775e50b80f72025413872aa0b09b5"
+      },
+      "description": "Copywriting, conversion, SEO, pricing and launch. By coreyhaines31.",
+      "author": {
+        "name": "coreyhaines31",
+        "url": "https://github.com/coreyhaines31"
+      },
+      "homepage": "https://github.com/coreyhaines31/marketingskills",
+      "category": "writing",
+      "tags": [
+        "community"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "andrej-karpathy-skills",
+      "source": {
+        "source": "github",
+        "repo": "multica-ai/andrej-karpathy-skills",
+        "sha": "2c606141936f1eeef17fa3043a72095b4765b9c2"
+      },
+      "description": "Guidelines against common LLM coding mistakes. By multica-ai.",
+      "author": {
+        "name": "multica-ai",
+        "url": "https://github.com/multica-ai"
+      },
+      "homepage": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "category": "code",
+      "tags": [
+        "community"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "ponytail",
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail",
+        "sha": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
+      },
+      "description": "Pushes for the least code that works. By DietrichGebert.",
+      "author": {
+        "name": "DietrichGebert",
+        "url": "https://github.com/DietrichGebert"
+      },
+      "homepage": "https://github.com/DietrichGebert/ponytail",
+      "category": "code",
+      "tags": [
+        "community"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "graphify",
+      "source": {
+        "source": "github",
+        "repo": "safishamsi/graphify",
+        "sha": "64c17f0f08cccbb0ac08a538d5879ddf136c4352"
+      },
+      "description": "Turns a codebase or documents into a knowledge graph. By safishamsi.",
+      "author": {
+        "name": "safishamsi",
+        "url": "https://github.com/safishamsi"
+      },
+      "homepage": "https://github.com/safishamsi/graphify",
+      "category": "code",
+      "tags": [
+        "community"
+      ],
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "ecc",
+      "source": {
+        "source": "github",
+        "repo": "affaan-m/everything-claude-code",
+        "sha": "88e768f5966094ce7ee163d205ce61c0a566ae31"
+      },
+      "description": "Large library of engineering playbooks and agents. By affaan-m.",
+      "author": {
+        "name": "affaan-m",
+        "url": "https://github.com/affaan-m"
+      },
+      "homepage": "https://github.com/affaan-m/everything-claude-code",
+      "category": "code",
+      "tags": [
+        "community"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "find-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "vercel-labs/skills",
+        "path": "skills",
+        "sha": "cf40f6eb937e8ec9212250622e95d59b276f6802"
+      },
+      "description": "Finds and installs other skills. By vercel-labs.",
+      "author": {
+        "name": "vercel-labs",
+        "url": "https://github.com/vercel-labs"
+      },
+      "homepage": "https://github.com/vercel-labs/skills",
+      "category": "code",
+      "tags": [
+        "community"
+      ],
+      "license": "MIT",
+      "skills": [
+        "./find-skills"
+      ]
+    },
+    {
+      "name": "agent-reach",
+      "source": {
+        "source": "github",
+        "repo": "Panniantong/Agent-Reach",
+        "sha": "af15a76c4a1debb6246e5d99cef1af0535bd56e3"
+      },
+      "description": "Reads public posts, transcripts and threads. By Panniantong.",
+      "author": {
+        "name": "Panniantong",
+        "url": "https://github.com/Panniantong"
+      },
+      "homepage": "https://github.com/Panniantong/Agent-Reach",
+      "category": "research",
+      "tags": [
+        "community"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "llm-council",
+      "source": {
+        "source": "github",
+        "repo": "aiwithremy/claude-skills-llm-council",
+        "sha": "55ee36e89e0f3f780099ac50332fbb3ec8d14738"
+      },
+      "description": "Five advisers argue over a decision, then a verdict. By aiwithremy.",
+      "author": {
+        "name": "aiwithremy",
+        "url": "https://github.com/aiwithremy"
+      },
+      "homepage": "https://github.com/aiwithremy/claude-skills-llm-council",
+      "category": "research",
+      "tags": [
+        "community"
+      ],
+      "skills": [
+        "./"
+      ]
+    },
+    {
+      "name": "day-trader-skill",
+      "source": {
+        "source": "github",
+        "repo": "Jakeschincariol/day-trader-skill",
+        "sha": "3d0f4ef6986f4984b7c6bd46f7ff4f87744c3abd"
+      },
+      "description": "Practice analysis for US stocks with a paper broker. By Jakeschincariol.",
+      "author": {
+        "name": "Jakeschincariol",
+        "url": "https://github.com/Jakeschincariol"
+      },
+      "homepage": "https://github.com/Jakeschincariol/day-trader-skill",
+      "category": "research",
+      "tags": [
+        "community"
+      ],
+      "license": "MIT"
+    }
+  ]
+}
