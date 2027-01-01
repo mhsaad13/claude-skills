@@ -4,12 +4,12 @@
     "name": "Saad Mahdaoui",
     "url": "https://github.com/mhsaad13"
   },
-  "description": "Claude skills by Saad Mahdaoui, and a credited pack of community skills for design, motion, writing and code.",
+  "description": "Claude skills by Saad Mahdaoui, and a credited pack of community skills for design, video, writing and code.",
   "plugins": [
     {
       "name": "saad-skills",
       "source": "./plugins/saad-skills",
-      "description": "Three skills by Saad Mahdaoui: goal-runner, prompt-tuner, human-slide-design.",
+      "description": "Five skills by Saad Mahdaoui: goal-runner, prompt-tuner, human-slide-design, short-form-video, explainer-3d-video.",
       "author": {
         "name": "Saad Mahdaoui",
         "url": "https://github.com/mhsaad13"
@@ -20,7 +20,7 @@
     {
       "name": "community-skills",
       "source": "./plugins/community-skills",
-      "description": "Eleven skills by other authors in one install: find-skills, graphify and the design skills.",
+      "description": "Eighteen skills by other authors in one install: find-skills, graphify, and skills for design and video.",
       "author": {
         "name": "The authors named in each skill's SOURCE.md",
         "url": "https://github.com/mhsaad13/claude-skills/blob/main/PACK.md"
@@ -302,6 +302,82 @@
         "community"
       ],
       "license": "Apache-2.0"
+    },
+    {
+      "name": "ffmpeg-skill",
+      "source": {
+        "source": "github",
+        "repo": "kajisho5/ffmpeg-skill",
+        "sha": "a57538c159e824f55fe87027765c74a5f96aa483"
+      },
+      "description": "Cuts, captions, reframes and levels video and audio on your computer. By kajisho5.",
+      "author": {
+        "name": "kajisho5",
+        "url": "https://github.com/kajisho5"
+      },
+      "homepage": "https://github.com/kajisho5/ffmpeg-skill",
+      "category": "motion",
+      "tags": [
+        "community"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "watch",
+      "source": {
+        "source": "github",
+        "repo": "bradautomates/claude-video",
+        "sha": "03ceb42f7fa2c4439aca01752118044baabffb8f"
+      },
+      "description": "Watches a video and answers questions about it. By Bradley Bonanno.",
+      "author": {
+        "name": "Bradley Bonanno",
+        "url": "https://github.com/bradautomates"
+      },
+      "homepage": "https://github.com/bradautomates/claude-video",
+      "category": "motion",
+      "tags": [
+        "community"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "cinematic-skill",
+      "source": {
+        "source": "github",
+        "repo": "Moh4696/cinematic-skill",
+        "sha": "bf435561c6203f90f971300efe952b68b5ec3417"
+      },
+      "description": "Narrated films built from code: one camera over photos, maps and cards. By exploraX.",
+      "author": {
+        "name": "exploraX",
+        "url": "https://github.com/Moh4696"
+      },
+      "homepage": "https://github.com/Moh4696/cinematic-skill",
+      "category": "motion",
+      "tags": [
+        "community"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "cartoon-shorts-kit",
+      "source": {
+        "source": "github",
+        "repo": "WinkLore/cartoon-shorts-kit",
+        "sha": "168c53569d7c27954de164ecb1cb3d7e1672560f"
+      },
+      "description": "Vertical cartoon shorts: 2D characters in a 3D world. By WinkLore.",
+      "author": {
+        "name": "WinkLore",
+        "url": "https://github.com/WinkLore"
+      },
+      "homepage": "https://github.com/WinkLore/cartoon-shorts-kit",
+      "category": "motion",
+      "tags": [
+        "community"
+      ],
+      "license": "MIT"
     },
     {
       "name": "taste-skill",

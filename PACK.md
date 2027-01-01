@@ -4,7 +4,7 @@ These are skills I use and did not write. The credit belongs to the authors name
 
 ## The copied ones, in one install
 
-These eleven are copied into this repository, unchanged, because their licenses allow it. Each folder holds the author's license and a `SOURCE.md` with the original link and the exact version.
+These eighteen are copied into this repository, unchanged, because their licenses allow it. Each folder holds the author's license and a `SOURCE.md` with the original link and the exact version.
 
 ```
 /plugin marketplace add mhsaad13/claude-skills
@@ -24,8 +24,15 @@ These eleven are copied into this repository, unchanged, because their licenses 
 | [apple-design](plugins/community-skills/skills/apple-design) | Apple's approach to interface design and motion, for the web. | [Emil Kowalski](https://github.com/emilkowalski/skill) | MIT |
 | [improve-animations](plugins/community-skills/skills/improve-animations) | Reviews and fixes motion you already have. | [Emil Kowalski](https://github.com/emilkowalski/skill) | MIT |
 | [antialgorithm](plugins/community-skills/skills/antialgorithm) | Stops the safe, average pick in names, ideas, layouts and copy. | [mankidev](https://github.com/mankidev/antialgorithm) | MIT |
+| [ffmpeg-skill](plugins/community-skills/skills/ffmpeg-skill) | Cuts, captions, reframes and levels video and audio on your computer. Downloads its program with npx the first time. | [kajisho5](https://github.com/kajisho5/ffmpeg-skill) | MIT |
+| [watch](plugins/community-skills/skills/watch) | Watches a video and answers questions about it. With a Gemini key set, it uploads the video to Google. | [Bradley Bonanno](https://github.com/bradautomates/claude-video) | MIT |
+| [hyperframes](plugins/community-skills/skills/hyperframes) | Makes and edits videos from HTML. Uses the next two. | [HeyGen](https://github.com/heygen-com/hyperframes) | Apache-2.0 |
+| [hyperframes-cli](plugins/community-skills/skills/hyperframes-cli) | The commands to check, preview and render a HyperFrames video. | [HeyGen](https://github.com/heygen-com/hyperframes) | Apache-2.0 |
+| [hyperframes-registry](plugins/community-skills/skills/hyperframes-registry) | Ready-made transitions, titles, captions and charts for HyperFrames. | [HeyGen](https://github.com/heygen-com/hyperframes) | Apache-2.0 |
+| [cinematic-film](plugins/community-skills/skills/cinematic-film) | Narrated films built from code: one camera over photos, maps and cards. | [exploraX](https://github.com/Moh4696/cinematic-skill) | MIT |
+| [cartoon-shorts-kit](plugins/community-skills/skills/cartoon-shorts-kit) | Vertical cartoon shorts with 2D characters in a 3D world. Renders with Remotion, which larger companies must pay for. | [WinkLore, built from a skill by Mr omi](https://github.com/WinkLore/cartoon-shorts-kit) | MIT |
 
-## All 25 packs, from their authors
+## All 29 packs, from their authors
 
 These install straight from the author's own repository. Some hold more than the copies above, such as extra skills, hooks or a server.
 
@@ -58,6 +65,10 @@ Don't install a pack together with its copy from the list above, or you will hav
 | `transitions-dev` | Ready-made CSS transitions. | [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) | Custom | Free to use in your projects. The library itself may not be redistributed, so this pack only links to it. |
 | `motion-graphics-skills` | Animated charts, title sequences and launch films. | [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) | MIT |  |
 | `hyperframes` | Makes videos from HTML. | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 |  |
+| `ffmpeg-skill` | Cuts, captions, reframes and levels video and audio on your computer. | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | MIT | Downloads its program with npx the first time. Needs FFmpeg. |
+| `watch` | Watches a video and answers questions about it. | [bradautomates/claude-video](https://github.com/bradautomates/claude-video) | MIT | Installs a hook that checks its setup when a session starts. With a Gemini key set, it uploads the video to Google. |
+| `cinematic-skill` | Narrated films built from code: one camera over photos, maps and cards. | [Moh4696/cinematic-skill](https://github.com/Moh4696/cinematic-skill) | MIT |  |
+| `cartoon-shorts-kit` | Vertical cartoon shorts: 2D characters in a 3D world. | [WinkLore/cartoon-shorts-kit](https://github.com/WinkLore/cartoon-shorts-kit) | MIT | Built from a skill by Mr omi, credited in its NOTICE. Renders with Remotion, which larger companies must pay for. |
 
 ### Writing and marketing
 

@@ -2,7 +2,7 @@
 
 **A skill gave you a bad result?** That is the most useful thing you can send. Open an issue with the prompt you typed, what you got and what you expected. Remove private details first.
 
-**Changing one of my three skills**
+**Changing one of my five skills**
 1. Edit the files in `plugins/saad-skills/skills/<name>/`.
 2. Run the prompt from [evals](evals/README.md) for that skill, with your version and with the current one.
 3. Run `python3 scripts/validate.py`.

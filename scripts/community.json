@@ -9,5 +9,12 @@
   {"name": "emil-design-eng", "entry": "emil", "path": "skills/emil-design-eng", "author": "Emil Kowalski"},
   {"name": "apple-design", "entry": "emil", "path": "skills/apple-design", "author": "Emil Kowalski"},
   {"name": "improve-animations", "entry": "emil", "path": "skills/improve-animations", "author": "Emil Kowalski"},
-  {"name": "antialgorithm", "entry": "antialgorithm", "path": ".", "author": "mankidev"}
+  {"name": "antialgorithm", "entry": "antialgorithm", "path": ".", "author": "mankidev"},
+  {"name": "ffmpeg-skill", "entry": "ffmpeg-skill", "path": "skills/ffmpeg-skill", "author": "kajisho5"},
+  {"name": "watch", "entry": "watch", "path": "skills/watch", "author": "Bradley Bonanno"},
+  {"name": "hyperframes", "entry": "hyperframes", "path": "skills/hyperframes", "author": "HeyGen"},
+  {"name": "hyperframes-cli", "entry": "hyperframes", "path": "skills/hyperframes-cli", "author": "HeyGen"},
+  {"name": "hyperframes-registry", "entry": "hyperframes", "path": "skills/hyperframes-registry", "author": "HeyGen"},
+  {"name": "cinematic-film", "entry": "cinematic-skill", "path": "skills/cinematic-film", "author": "exploraX"},
+  {"name": "cartoon-shorts-kit", "entry": "cartoon-shorts-kit", "path": ".", "author": "WinkLore, built from a skill by Mr omi"}
 ]

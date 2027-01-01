@@ -1,7 +1,7 @@
 {
   "name": "saad-skills",
-  "version": "1.1.0",
-  "description": "goal-runner, prompt-tuner and human-slide-design: three skills for big goals, rough prompts and slides that do not look AI-made.",
+  "version": "1.2.0",
+  "description": "Five skills: big goals, rough prompts, slides that do not look AI-made, short videos and 3D explainers.",
   "author": {
     "name": "Saad Mahdaoui",
     "url": "https://github.com/mhsaad13"
@@ -14,6 +14,7 @@
     "productivity",
     "presentations",
     "prompting",
-    "writing"
+    "writing",
+    "video"
   ]
 }

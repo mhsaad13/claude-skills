@@ -1,6 +1,6 @@
 # Security
 
-My three skills are text, plus one Python script (`check_deck.py`) that reads a `.pptx` and can call LibreOffice to render it. They send nothing anywhere.
+My five skills are text, plus one Python script (`check_deck.py`) that reads a `.pptx` and can call LibreOffice to render it. They send nothing anywhere.
 
 The other skills are other people's work. Some include scripts, `graphify` installs a Python package, and some packs run hooks or an MCP server. [PACK.md](PACK.md) says which. I have not audited that code.
 
