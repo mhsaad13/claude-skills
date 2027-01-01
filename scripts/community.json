@@ -1,0 +1,13 @@
+[
+  {"name": "find-skills", "entry": "find-skills", "path": "skills/find-skills", "author": "Vercel"},
+  {"name": "graphify", "entry": "graphify", "path": "skills/graphify", "author": "Safi Shamsi and the Graphify contributors"},
+  {"name": "awwwards", "entry": "awwwards", "path": "awwwards", "author": "juliobsz"},
+  {"name": "jury", "entry": "jury", "path": "jury", "author": "juliobsz"},
+  {"name": "ui-ux-pro-max", "entry": "ui-ux-pro-max", "path": ".claude/skills/ui-ux-pro-max", "author": "nextlevelbuilder"},
+  {"name": "unslop", "entry": "unslop", "path": "skills/unslop", "author": "heydamir"},
+  {"name": "make-interfaces-feel-better", "entry": "make-interfaces-feel-better", "path": "skills/make-interfaces-feel-better", "author": "Jakub Krehel"},
+  {"name": "emil-design-eng", "entry": "emil", "path": "skills/emil-design-eng", "author": "Emil Kowalski"},
+  {"name": "apple-design", "entry": "emil", "path": "skills/apple-design", "author": "Emil Kowalski"},
+  {"name": "improve-animations", "entry": "emil", "path": "skills/improve-animations", "author": "Emil Kowalski"},
+  {"name": "antialgorithm", "entry": "antialgorithm", "path": ".", "author": "mankidev"}
+]

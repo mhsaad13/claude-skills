@@ -2,7 +2,7 @@
 
 [![validate](https://github.com/mhsaad13/claude-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/mhsaad13/claude-skills/actions/workflows/validate.yml) [![MIT license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-Four Claude skills I made and use: slides that don't look AI-made, rough prompts turned into clear ones, big goals taken to a checked result, and months of work turned into an honest LinkedIn post. Plus [23 skills by other people](PACK.md) that I rely on, credited and installed from their own repositories.
+Claude skills I use, in one place. Three are mine: slides that don't look AI-made, rough prompts turned into clear ones, and big goals taken to a checked result. Eleven more are [by other people](#skills-by-other-people), for design, finding skills and working in big projects, each with its author and license.
 
 ![The same five-slide talk made twice. On the left, without the skill, plain navy and white slides. On the right, with the skill, the slides are an exercise book, a bedside table with a phone, and a note pinned to a fridge.](assets/slides-before-after.png)
 
@@ -13,7 +13,10 @@ Four Claude skills I made and use: slides that don't look AI-made, rough prompts
 ```
 /plugin marketplace add mhsaad13/claude-skills
 /plugin install saad-skills@mhsaad13
+/plugin install community-skills@mhsaad13
 ```
+
+The first is mine, the second is the eleven by other people. Take either or both.
 
 **Cursor, Codex and other agents**, with the [skills CLI](https://github.com/vercel-labs/skills)
 
@@ -21,9 +24,11 @@ Four Claude skills I made and use: slides that don't look AI-made, rough prompts
 npx skills add mhsaad13/claude-skills
 ```
 
-**claude.ai**: download a zip from the [latest release](https://github.com/mhsaad13/claude-skills/releases/latest), then add it from **Plugins > Add > Upload plugin** (in older layouts, **Customize > Skills**). Code execution has to be on in your settings. [Anthropic's guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude) has the current steps.
+It lists all fourteen and lets you pick.
 
-## The four skills
+**claude.ai**: download the zip of the skill you want from the [latest release](https://github.com/mhsaad13/claude-skills/releases/latest), then add it from **Plugins > Add > Upload plugin** (in older layouts, **Customize > Skills**). Code execution has to be on in your settings. [Anthropic's guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude) has the current steps.
+
+## My three skills
 
 ### human-slide-design
 
@@ -59,27 +64,35 @@ For a goal too big for one prompt. It researches what a good result looks like, 
 
 It is slower and uses more tokens than just asking. Skip it for small jobs.
 
-### storytime
-
-Turns the notes from an internship, a fellowship or a long project into a plain LinkedIn post. It leaves out private details, points out numbers that disagree, and won't invent a lesson you didn't learn.
-
-> Storytime: write my LinkedIn post about the fellowship from notes.md.
-
 In Claude Code, the full command is `/saad-skills:prompt-tuner`, and the same for the others.
 
 ## Do they work?
 
-I ran each one against the same task without it. The slides are clearly better. The other three help less, because Claude already does part of it well. The [tests page](evals/README.md) has the inputs, both results and what I didn't test.
+I ran each one against the same task without it. The slides are clearly better. The other two help less, because Claude already does part of it well. The [tests page](evals/README.md) has the inputs, both results and what I didn't test.
 
 ## Skills by other people
 
-Websites, animation, video, writing, code and research, each pinned to the exact version I installed:
+I use these and did not write them. Eleven are included here, unchanged, with their authors' licenses:
+
+| Skill | What it does | Author | License |
+|---|---|---|---|
+| [find-skills](plugins/community-skills/skills/find-skills) | Finds the skill you need and helps you install it. | [Vercel](https://github.com/vercel-labs/skills) | MIT |
+| [graphify](plugins/community-skills/skills/graphify) | Turns a project into a map that Claude can search, instead of reading every file again. Installs a Python package the first time. | [Safi Shamsi and the Graphify contributors](https://github.com/safishamsi/graphify) | Apache-2.0 |
+| [awwwards](plugins/community-skills/skills/awwwards) | Builds a complete, art-directed website from one line. | [juliobsz](https://github.com/juliobsz/skills) | MIT |
+| [jury](plugins/community-skills/skills/jury) | Scores a live website and gives a ranked fix list. | [juliobsz](https://github.com/juliobsz/skills) | MIT |
+| [ui-ux-pro-max](plugins/community-skills/skills/ui-ux-pro-max) | Searchable styles, palettes, font pairings and UX rules. | [nextlevelbuilder](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT |
+| [unslop](plugins/community-skills/skills/unslop) | Gives a generic screen its own character. | [heydamir](https://github.com/heydamir/unslop) | CC-BY-4.0 |
+| [make-interfaces-feel-better](plugins/community-skills/skills/make-interfaces-feel-better) | Small details that make an interface feel right. | [Jakub Krehel](https://github.com/jakubkrehel/make-interfaces-feel-better) | MIT |
+| [emil-design-eng](plugins/community-skills/skills/emil-design-eng) | Interface motion and polish. | [Emil Kowalski](https://github.com/emilkowalski/skill) | MIT |
+| [apple-design](plugins/community-skills/skills/apple-design) | Apple's approach to interface design and motion, for the web. | [Emil Kowalski](https://github.com/emilkowalski/skill) | MIT |
+| [improve-animations](plugins/community-skills/skills/improve-animations) | Reviews and fixes motion you already have. | [Emil Kowalski](https://github.com/emilkowalski/skill) | MIT |
+| [antialgorithm](plugins/community-skills/skills/antialgorithm) | Stops the safe, average pick in names, ideas, layouts and copy. | [mankidev](https://github.com/mankidev/antialgorithm) | MIT |
 
 ```
-/plugin install impeccable@mhsaad13
+/plugin install community-skills@mhsaad13
 ```
 
-[See all 23, with authors, licenses and warnings](PACK.md).
+There are 25 packs in total, for websites, animation, video, writing, code and research. [See them all, with authors, licenses and warnings](PACK.md).
 
 ## Feedback
 
@@ -87,4 +100,4 @@ If a skill gives you a bad result, [open an issue](https://github.com/mhsaad13/c
 
 If one saves you time, a star helps other people find it.
 
-Made by [Saad Mahdaoui](https://github.com/mhsaad13) with Claude. [MIT license](LICENSE) for the four skills. The skills in the pack keep their authors' licenses.
+Made by [Saad Mahdaoui](https://github.com/mhsaad13) with Claude. [MIT license](LICENSE) for my three skills. The others keep their authors' licenses.

@@ -38,12 +38,19 @@ for folder in skills:
     check(0 < len(fields.get("description", "")) <= 1024, f"{folder.name}: description missing or over 1024 characters")
     check(len(text.splitlines()) <= 500, f"{folder.name}: SKILL.md is over 500 lines")
 
+community = sorted((ROOT / "plugins/community-skills/skills").iterdir())
+listed = {skill["name"] for skill in json.loads((ROOT / "scripts/community.json").read_text(encoding="utf-8"))}
+check({folder.name for folder in community} == listed, "community-skills: folders and scripts/community.json differ")
+for folder in community:
+    for name in ("SKILL.md", "LICENSE", "SOURCE.md"):
+        check((folder / name).is_file(), f"{folder.name}: no {name}")
+
 for page in ROOT.rglob("*.md"):
-    if ".git" in page.parts:
+    if ".git" in page.parts or "community-skills" in page.parts:
         continue
     for link in re.findall(r"\]\(([^)#\s]+)", page.read_text(encoding="utf-8")):
         if not re.match(r"[a-z]+:", link) and not link.startswith("../../"):
             check((page.parent / link).exists(), f"{page.relative_to(ROOT)}: broken link {link}")
 
-print("\n".join(errors) or f"OK: {len(skills)} skills, {len(names)} marketplace entries")
+print("\n".join(errors) or f"OK: {len(skills)} own skills, {len(community)} community skills, {len(names)} marketplace entries")
 sys.exit(bool(errors))

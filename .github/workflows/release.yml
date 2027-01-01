@@ -13,8 +13,9 @@ jobs:
       - name: Zip each skill for claude.ai
         run: |
           mkdir dist
-          cd plugins/saad-skills/skills
-          for skill in */; do zip -qr "$GITHUB_WORKSPACE/dist/${skill%/}.zip" "$skill"; done
+          for folder in plugins/*/skills; do
+            (cd "$folder" && for skill in */; do zip -qr "$GITHUB_WORKSPACE/dist/${skill%/}.zip" "$skill"; done)
+          done
       - name: Attach the zips to the release
         run: |
           # The release exists already when it was made on the website. A pushed tag has none yet.

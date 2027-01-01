@@ -4,18 +4,29 @@
     "name": "Saad Mahdaoui",
     "url": "https://github.com/mhsaad13"
   },
-  "description": "Four tested Claude skills by Saad Mahdaoui, and a credited pack of community skills installed from their authors' own repositories.",
+  "description": "Claude skills by Saad Mahdaoui, and a credited pack of community skills for design, motion, writing and code.",
   "plugins": [
     {
       "name": "saad-skills",
       "source": "./plugins/saad-skills",
-      "description": "Four tested skills by Saad Mahdaoui: goal-runner, prompt-tuner, human-slide-design, storytime.",
+      "description": "Three skills by Saad Mahdaoui: goal-runner, prompt-tuner, human-slide-design.",
       "author": {
         "name": "Saad Mahdaoui",
         "url": "https://github.com/mhsaad13"
       },
       "license": "MIT",
       "category": "productivity"
+    },
+    {
+      "name": "community-skills",
+      "source": "./plugins/community-skills",
+      "description": "Eleven skills by other authors in one install: find-skills, graphify and the design skills.",
+      "author": {
+        "name": "The authors named in each skill's SOURCE.md",
+        "url": "https://github.com/mhsaad13/claude-skills/blob/main/PACK.md"
+      },
+      "license": "MIT AND Apache-2.0 AND CC-BY-4.0",
+      "category": "design"
     },
     {
       "name": "awwwards",
@@ -63,7 +74,7 @@
         "source": "git-subdir",
         "url": "pbakaus/impeccable",
         "path": "plugin",
-        "sha": "6e7765487e0753ba4ac7fd9cd8af6b6086e7d78a"
+        "sha": "b6ac55db8e4d880695f2a5f03dc39e9facf0e839"
       },
       "description": "Designs, critiques and polishes app and web interfaces. By pbakaus.",
       "author": {
@@ -82,7 +93,7 @@
       "source": {
         "source": "github",
         "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-        "sha": "6ee57c6a2942d0ab868b022229f5a20c306e9f9a"
+        "sha": "662ee36deaf157f173ec1a0cd791f0540965ce0f"
       },
       "description": "Searchable styles, palettes, font pairings and UX rules. By nextlevelbuilder.",
       "author": {
@@ -120,7 +131,7 @@
       "source": {
         "source": "github",
         "repo": "jakubkrehel/make-interfaces-feel-better",
-        "sha": "9aa32c09fcc396e1bbcab01ab43eb25a7434f12d"
+        "sha": "120bddc4ccd092115d1d1db3df43f89b5b274f2c"
       },
       "description": "Small details that make an interface feel right. By jakubkrehel.",
       "author": {
@@ -154,13 +165,51 @@
       "license": "MIT"
     },
     {
+      "name": "antialgorithm",
+      "source": {
+        "source": "github",
+        "repo": "mankidev/antialgorithm",
+        "sha": "f01c0ae312d9c70a54c5b8633e857e5e960449c2"
+      },
+      "description": "Stops the safe, average pick in names, ideas, layouts and copy. By mankidev.",
+      "author": {
+        "name": "mankidev",
+        "url": "https://github.com/mankidev"
+      },
+      "homepage": "https://github.com/mankidev/antialgorithm",
+      "category": "websites",
+      "tags": [
+        "community"
+      ],
+      "license": "MIT"
+    },
+    {
+      "name": "scrolltide-ai-studio",
+      "source": {
+        "source": "github",
+        "repo": "scrolltide/ai-studio-skill",
+        "sha": "c8c10b236cb6be5ad3bb30e31b51bfe521ad23a8"
+      },
+      "description": "Builds websites that move as you scroll. By scrolltide.",
+      "author": {
+        "name": "scrolltide",
+        "url": "https://github.com/scrolltide"
+      },
+      "homepage": "https://github.com/scrolltide/ai-studio-skill",
+      "category": "websites",
+      "tags": [
+        "community"
+      ],
+      "license": "MIT, library separate"
+    },
+    {
       "name": "emil",
       "source": {
         "source": "github",
         "repo": "emilkowalski/skill",
-        "sha": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
+        "sha": "68bb9f8d35d914dc699e2e2e0540ab88d80f3717"
       },
-      "description": "Animation and design engineering, including apple-design and review-animations. By emilkowalski.",
+      "description": "Animation and design engineering, including apple-design and improve-animations. By emilkowalski.",
       "author": {
         "name": "emilkowalski",
         "url": "https://github.com/emilkowalski"
@@ -197,7 +246,7 @@
         "source": "git-subdir",
         "url": "Jakubantalik/transitions.dev",
         "path": "skills",
-        "sha": "fbd2aee22cc504cd8e33a604e1d05efa34719b1b"
+        "sha": "cc33d357f8b58122b30d722fd08468a16ca30716"
       },
       "description": "Ready-made CSS transitions. By Jakubantalik.",
       "author": {
@@ -221,7 +270,7 @@
       "source": {
         "source": "github",
         "repo": "charlie947/motion-graphics-skills",
-        "sha": "229022ebca76972e119e36ada23a1648d51665ab"
+        "sha": "d99fc1b353532f2384d93a1441337d4d41384a3b"
       },
       "description": "Animated charts, title sequences and launch films. By charlie947.",
       "author": {
@@ -240,7 +289,7 @@
       "source": {
         "source": "github",
         "repo": "heygen-com/hyperframes",
-        "sha": "497ea1c2291f2c483f2bfc1e68d97c7d5ffba758"
+        "sha": "03e9f244456be6ad9209686ba5cadf7a7e66f466"
       },
       "description": "Makes videos from HTML. By heygen-com.",
       "author": {
@@ -278,7 +327,7 @@
       "source": {
         "source": "github",
         "repo": "blader/humanizer",
-        "sha": "772ddef05eaca885ea74a24eb3ff56c96a200a3b"
+        "sha": "4440bf266fc1958ed52729e830c0c9139f6dbfc3"
       },
       "description": "Removes the signs of AI writing. By blader.",
       "author": {
@@ -297,7 +346,7 @@
       "source": {
         "source": "github",
         "repo": "coreyhaines31/marketingskills",
-        "sha": "52e78c716af775e50b80f72025413872aa0b09b5"
+        "sha": "47035bbd89c1b472dc54c011189d234d68e9c234"
       },
       "description": "Copywriting, conversion, SEO, pricing and launch. By coreyhaines31.",
       "author": {
@@ -354,7 +403,7 @@
       "source": {
         "source": "github",
         "repo": "safishamsi/graphify",
-        "sha": "64c17f0f08cccbb0ac08a538d5879ddf136c4352"
+        "sha": "6f8b2d1da28a9b53b7282ea2bfdaa90f1032f770"
       },
       "description": "Turns a codebase or documents into a knowledge graph. By safishamsi.",
       "author": {
@@ -373,7 +422,7 @@
       "source": {
         "source": "github",
         "repo": "affaan-m/everything-claude-code",
-        "sha": "88e768f5966094ce7ee163d205ce61c0a566ae31"
+        "sha": "d2ea884e813acaef74362f09a53f4a5d6626ecdd"
       },
       "description": "Large library of engineering playbooks and agents. By affaan-m.",
       "author": {
@@ -393,7 +442,7 @@
         "source": "git-subdir",
         "url": "vercel-labs/skills",
         "path": "skills",
-        "sha": "cf40f6eb937e8ec9212250622e95d59b276f6802"
+        "sha": "d39719a60cc463f507bec94c362b15b2bdd08a4e"
       },
       "description": "Finds and installs other skills. By vercel-labs.",
       "author": {
@@ -415,7 +464,7 @@
       "source": {
         "source": "github",
         "repo": "Panniantong/Agent-Reach",
-        "sha": "af15a76c4a1debb6246e5d99cef1af0535bd56e3"
+        "sha": "6b0b283ef90c6078ba1e49d84bfd8b1b24b05722"
       },
       "description": "Reads public posts, transcripts and threads. By Panniantong.",
       "author": {

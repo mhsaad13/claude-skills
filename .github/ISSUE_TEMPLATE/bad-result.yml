@@ -6,7 +6,7 @@ body:
     id: skill
     attributes:
       label: Skill
-      options: [goal-runner, prompt-tuner, human-slide-design, storytime, something in the pack]
+      options: [goal-runner, prompt-tuner, human-slide-design, a skill by someone else]
     validations: {required: true}
   - type: textarea
     id: prompt

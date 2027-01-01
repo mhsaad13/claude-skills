@@ -1,0 +1,15 @@
+{
+  "name": "community-skills",
+  "version": "1.0.0",
+  "description": "Eleven skills by other authors in one install: find-skills, graphify and the design skills. Each skill's SOURCE.md names its author and license.",
+  "author": {
+    "name": "Various authors, packaged by Saad Mahdaoui"
+  },
+  "homepage": "https://github.com/mhsaad13/claude-skills",
+  "repository": "https://github.com/mhsaad13/claude-skills",
+  "license": "MIT AND Apache-2.0 AND CC-BY-4.0",
+  "keywords": [
+    "design",
+    "community"
+  ]
+}

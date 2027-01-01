@@ -1,11 +1,39 @@
-# Community pack
+# Community skills
 
-These are skills I use and did not write. Each one is installed straight from its author's own repository, so nothing is copied here and the author keeps the credit, the stars and the license.
+These are skills I use and did not write. The credit belongs to the authors named here.
+
+## The copied ones, in one install
+
+These eleven are copied into this repository, unchanged, because their licenses allow it. Each folder holds the author's license and a `SOURCE.md` with the original link and the exact version.
 
 ```
 /plugin marketplace add mhsaad13/claude-skills
+/plugin install community-skills@mhsaad13
+```
+
+| Skill | What it does | Author | License |
+|---|---|---|---|
+| [find-skills](plugins/community-skills/skills/find-skills) | Finds the skill you need and helps you install it. | [Vercel](https://github.com/vercel-labs/skills) | MIT |
+| [graphify](plugins/community-skills/skills/graphify) | Turns a project into a map that Claude can search, instead of reading every file again. Installs a Python package the first time. | [Safi Shamsi and the Graphify contributors](https://github.com/safishamsi/graphify) | Apache-2.0 |
+| [awwwards](plugins/community-skills/skills/awwwards) | Builds a complete, art-directed website from one line. | [juliobsz](https://github.com/juliobsz/skills) | MIT |
+| [jury](plugins/community-skills/skills/jury) | Scores a live website and gives a ranked fix list. | [juliobsz](https://github.com/juliobsz/skills) | MIT |
+| [ui-ux-pro-max](plugins/community-skills/skills/ui-ux-pro-max) | Searchable styles, palettes, font pairings and UX rules. | [nextlevelbuilder](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT |
+| [unslop](plugins/community-skills/skills/unslop) | Gives a generic screen its own character. | [heydamir](https://github.com/heydamir/unslop) | CC-BY-4.0 |
+| [make-interfaces-feel-better](plugins/community-skills/skills/make-interfaces-feel-better) | Small details that make an interface feel right. | [Jakub Krehel](https://github.com/jakubkrehel/make-interfaces-feel-better) | MIT |
+| [emil-design-eng](plugins/community-skills/skills/emil-design-eng) | Interface motion and polish. | [Emil Kowalski](https://github.com/emilkowalski/skill) | MIT |
+| [apple-design](plugins/community-skills/skills/apple-design) | Apple's approach to interface design and motion, for the web. | [Emil Kowalski](https://github.com/emilkowalski/skill) | MIT |
+| [improve-animations](plugins/community-skills/skills/improve-animations) | Reviews and fixes motion you already have. | [Emil Kowalski](https://github.com/emilkowalski/skill) | MIT |
+| [antialgorithm](plugins/community-skills/skills/antialgorithm) | Stops the safe, average pick in names, ideas, layouts and copy. | [mankidev](https://github.com/mankidev/antialgorithm) | MIT |
+
+## All 25 packs, from their authors
+
+These install straight from the author's own repository. Some hold more than the copies above, such as extra skills, hooks or a server.
+
+```
 /plugin install <install name>@mhsaad13
 ```
+
+Don't install a pack together with its copy from the list above, or you will have the same skill twice.
 
 ### Websites and interfaces
 
@@ -18,12 +46,14 @@ These are skills I use and did not write. Each one is installed straight from it
 | `unslop` | Gives a generic screen its own character. | [heydamir/unslop](https://github.com/heydamir/unslop) | CC-BY-4.0 |  |
 | `make-interfaces-feel-better` | Small details that make an interface feel right. | [jakubkrehel/make-interfaces-feel-better](https://github.com/jakubkrehel/make-interfaces-feel-better) | MIT |  |
 | `replica-skill` | Maps an existing app, then rebuilds the idea as your own. | [Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill) | MIT |  |
+| `antialgorithm` | Stops the safe, average pick in names, ideas, layouts and copy. | [mankidev/antialgorithm](https://github.com/mankidev/antialgorithm) | MIT |  |
+| `scrolltide-ai-studio` | Builds websites that move as you scroll. | [scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) | MIT, library separate | Its library of finished builds may be used for your sites but not redistributed, so this pack only links to it. |
 
 ### Motion and video
 
 | Install name | What it does | Author and source | License | Good to know |
 |---|---|---|---|---|
-| `emil` | Animation and design engineering, including apple-design and review-animations. | [emilkowalski/skill](https://github.com/emilkowalski/skill) | MIT |  |
+| `emil` | Animation and design engineering, including apple-design and improve-animations. | [emilkowalski/skill](https://github.com/emilkowalski/skill) | MIT |  |
 | `gsap-skills` | Official GSAP skills: tweens, timelines, ScrollTrigger, React. | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | MIT |  |
 | `transitions-dev` | Ready-made CSS transitions. | [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) | Custom | Free to use in your projects. The library itself may not be redistributed, so this pack only links to it. |
 | `motion-graphics-skills` | Animated charts, title sequences and launch films. | [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) | MIT |  |
@@ -57,9 +87,9 @@ These are skills I use and did not write. Each one is installed straight from it
 
 ## How it works
 
-- **Pinned.** Every entry points to one exact commit, the one I installed and checked. An author's later change can't reach you until the pin here is moved.
-- **Checked every month.** A [scheduled job](.github/workflows/pack-check.yml) looks for repositories that have gone, licenses that changed and pins that have fallen behind.
-- **What was checked.** Every entry was installed with Claude Code on 27 December 2026, and its skills showed up. I have not run formal tests on these skills, and I have not audited their code for security.
+- **Pinned.** Every entry points to one exact commit. An author's later change can't reach you until the pin here is moved. All pins were moved to the latest version on 1 January 2027.
+- **Checked every month.** A [scheduled job](.github/workflows/pack-check.yml) looks for repositories that have gone, licenses that changed, pins that have fallen behind, and copies that differ from the original.
+- **What was checked.** Every entry was installed with Claude Code and its skills showed up. I have not run formal tests on these skills, and I have not audited their code for security.
 
 A skill is a set of instructions that Claude follows, and hooks run commands on your computer. Read a skill before you install it, wherever you found it.
 
